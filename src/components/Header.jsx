@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Navbar, Nav, Container, Button } from 'react-bootstrap';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faShoppingCart } from "@fortawesome/free-solid-svg-icons";
+import miImagen from './react.svg' // Importa la imagen
 
 const Header = () => {
     return(
@@ -12,7 +13,8 @@ const Header = () => {
                        <img
                         //src="https://via.placeholder.com/40"
                         //alt="Logo"
-                        src="./src/components/react.svg"
+                        //src="./src/components/react.svg"
+                        src={miImagen}
                         className="d-inline-block align-top me-2"
                     />
                     <span>Compras Web - Tu Shopping Online</span>

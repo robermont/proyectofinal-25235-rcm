@@ -4,6 +4,7 @@ import { CartContext } from "./CartContext";
 import OverlayTrigger from 'react-bootstrap/OverlayTrigger';
 import Tooltip from 'react-bootstrap/Tooltip';
 import ProductCard from './ProductCard';
+import miImagenCarr from './shopping_15483291.png' // Importa la imagen
 
 import { Link } from 'react-router-dom';
 import { faShoppingCart } from "@fortawesome/free-solid-svg-icons";
@@ -57,7 +58,7 @@ return (
                     onClick={() => vaciarCarrito() }
                 >
                     {/*<i class="fa-solid fa-plus"></i>*/}
-                    <Image src="./src/components/shopping_15483291.png" alt="" style={{width:"1.5rem"}}></Image>
+                    <Image src={miImagenCarr} alt="" style={{width:"1.5rem"}}></Image>
 
                     
             
