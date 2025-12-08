@@ -5,13 +5,19 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 // import {  } from '@fortawesome/free-solid-svg-icons';
 import { faFacebook, faInstagram, faTwitter } from '@fortawesome/free-brands-svg-icons';
 
-
-
-
-
 const Footer = () => {
+
+    const footerStyle = {
+    position: 'fixed',
+    bottom: 0,
+    left: 0,
+    width: '100%',
+    zIndex: 1000,
+    
+    }
+
     return(
-        <footer className="bg-primary text-white text-center py-4 mt-4">
+        <footer className="bg-primary text-white text-center py-1 mt-5 " style={footerStyle}>
             <Container>
                 <Row>
                     <Col md={6}>

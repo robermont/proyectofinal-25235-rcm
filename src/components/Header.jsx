@@ -15,7 +15,7 @@ const Header = () => {
                         src="./src/assets/react.svg"
                         className="d-inline-block align-top me-2"
                     />
-                    <span>Mercado Web - Tu Shopping Online</span>
+                    <span>Compras Web - Tu Shopping Online</span>
                 </Navbar.Brand>
 
                 <Nav className="ms-auto align-items-center fs-5 fw-semibold">

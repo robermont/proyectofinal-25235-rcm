@@ -7,7 +7,7 @@ const ProductCard = ({ product, agregarAlCarrito }) => {
         <Card className="h-100 d-flex flex-column border-primary border-3">
             <Card.Img
                 variant="top"
-                src={product.images}
+                src={product.image}
                 alt={product.title}
                 className="card-img-top img-fluid"
                 style={{ height: '300px', objectFit: 'cover' }}
