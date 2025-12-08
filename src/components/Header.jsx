@@ -12,7 +12,7 @@ const Header = () => {
                        <img
                         //src="https://via.placeholder.com/40"
                         //alt="Logo"
-                        src="./src/assets/react.svg"
+                        src="./src/react.svg"
                         className="d-inline-block align-top me-2"
                     />
                     <span>Compras Web - Tu Shopping Online</span>
