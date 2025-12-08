@@ -57,7 +57,7 @@ return (
                     onClick={() => vaciarCarrito() }
                 >
                     {/*<i class="fa-solid fa-plus"></i>*/}
-                    <Image src="./src/shopping_15483291.png" alt="" style={{width:"1.5rem"}}></Image>
+                    <Image src="./src/components/shopping_15483291.png" alt="" style={{width:"1.5rem"}}></Image>
 
                     
             
